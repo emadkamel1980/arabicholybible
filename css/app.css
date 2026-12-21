@@ -370,6 +370,8 @@ input[type="range"] { -webkit-appearance: none; appearance: none; background: tr
 .expander .chevron, .row-button .chevron { margin-inline-start: auto; color: var(--SubTextBr); width: 12px; height: 12px; }
 .row-button { margin-top: 22px; }
 .row-button:hover { border-color: var(--AccentBr); }
+a.row-button { color: inherit; text-decoration: none; box-sizing: border-box; }
+.row-button + .row-button { margin-top: 8px; }
 
 .custom-panel { margin-top: 12px; }
 .custom-preview { border-radius: 10px; padding: 10px 16px 12px; border: 1px solid var(--BorderBr); font-family: var(--reader-font); font-size: 22px; line-height: 36px; text-align: justify; }

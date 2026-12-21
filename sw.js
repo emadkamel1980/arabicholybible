@@ -6,7 +6,7 @@
  */
 "use strict";
 
-const CACHE = "bible-20-39fc2da79e";
+const CACHE = "bible-20-5e74194991";
 const FILES = [
   "./",
   "css/app.css",
@@ -51,7 +51,10 @@ self.addEventListener("activate", event => {
 
 self.addEventListener("fetch", event => {
   const request = event.request;
-  if (request.method !== "GET" || new URL(request.url).origin !== self.location.origin) return;
+  const url = new URL(request.url);
+  if (request.method !== "GET" || url.origin !== self.location.origin) return;
+  // The reading pages (read/, made for search engines) always come from the site, so they are never out of date.
+  if (url.pathname.includes("/read/")) return;
   event.respondWith(
     caches.open(CACHE).then(cache =>
       cache.match(request, { ignoreSearch: true }).then(hit => {

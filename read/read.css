@@ -1,0 +1,76 @@
+/* The reading pages (tools/build_pages.py): the program's colors and its default font. */
+@font-face { font-family: "Amiri"; font-weight: 400; font-display: swap;
+  src: local("Amiri"), local("Amiri Regular"), local("Amiri-Regular"), url(../fonts/amiri-regular.woff2) format("woff2"); }
+@font-face { font-family: "Amiri"; font-weight: 700; font-display: swap;
+  src: local("Amiri Bold"), local("Amiri-Bold"), url(../fonts/amiri-bold.woff2) format("woff2"); }
+:root { color-scheme: dark; --bg: #15203A; --head: #0C1426; --panel: #111A30; --text: #E2E8F1; --sub: #9AA2B1;
+  --accent: #F2C14E; --line: #2C3549; --ui: "Segoe UI", Tahoma, "Noto Sans Arabic", system-ui, sans-serif; }
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body { margin: 0; background: var(--bg); color: var(--text); font-family: var(--ui); font-size: 16px; line-height: 1.6; }
+a { color: var(--accent); text-decoration: none; }
+a:hover { text-decoration: underline; }
+.top { position: sticky; top: 0; z-index: 2; display: flex; align-items: center; justify-content: space-between; gap: 12px;
+  padding: 10px 20px; background: var(--head); border-bottom: 1px solid var(--line); }
+.brand { display: flex; align-items: center; gap: 12px; color: #F5F7FA; min-width: 0; }
+.brand:hover { text-decoration: none; }
+.brand img { flex: none; border-radius: 8px; }
+.brand span { display: flex; flex-direction: column; min-width: 0; }
+.brand b { font-family: "Sakkal Majalla", "Amiri", serif; font-size: 24px; line-height: 1.1; }
+.brand small { font-size: 12px; color: #BBBEC5; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.open { flex: none; padding: 8px 16px; border-radius: 20px; background: var(--accent); color: #1A1A1C; font-weight: 700; font-size: 14px; }
+.open:hover { text-decoration: none; filter: brightness(1.06); }
+.crumbs { max-width: 1012px; margin: 0 auto; padding: 14px 36px 0; font-size: 14px; color: var(--sub); }
+.crumbs a { color: var(--sub); }
+.crumbs a:hover { color: var(--accent); }
+.crumbs .sep { margin: 0 4px; opacity: .7; }
+.page { max-width: 1012px; margin: 0 auto; padding: 10px 36px 40px; }
+h1 { margin: 14px 0 4px; font-family: "Amiri", serif; font-size: 34px; line-height: 1.5; font-weight: 700; }
+h1 .ch { color: var(--accent); white-space: nowrap; }
+h1 .ch::before { content: "— "; color: var(--sub); }
+.info { margin: 0 0 22px; color: var(--sub); font-size: 14px; }
+.lead { color: var(--sub); }
+.text { font-family: "Amiri", serif; font-size: 26px; text-align: justify; text-justify: inter-word; }
+.text p { margin: 0 0 10px; line-height: 1.85; }
+.text .ch-title { text-align: center; color: var(--sub); font-size: 21px; margin-bottom: 20px; }
+.vn { font-family: var(--ui); font-weight: 700; font-size: 14px; color: var(--accent); vertical-align: super; line-height: 0; }
+.pager { display: flex; align-items: stretch; justify-content: space-between; gap: 10px; margin: 30px 0 18px; }
+.pager a, .pager span { flex: 1 1 0; text-align: center; padding: 10px; border-radius: 10px; }
+.pager a { border: 1px solid var(--line); background: var(--panel); color: var(--text); font-weight: 600; }
+.pager a:hover { border-color: var(--accent); text-decoration: none; }
+.pager small { display: block; color: var(--sub); font-weight: 400; font-size: 13px; }
+.pager .all { flex: 0 1 auto; display: flex; align-items: center; justify-content: center; padding: 10px 18px; }
+.app-note { margin-top: 8px; padding: 14px 16px; border-radius: 10px; background: var(--panel); border: 1px solid var(--line); color: var(--sub); font-size: 15px; }
+.app-note a { font-weight: 700; }
+.list-head { margin: 26px 0 12px; font-size: 18px; color: var(--text); }
+.list-head small { color: var(--sub); font-weight: 400; font-size: 14px; }
+.chapters { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(56px, 1fr)); gap: 8px; }
+.chapters a { display: block; padding: 10px 0; text-align: center; border-radius: 8px; border: 1px solid var(--line); background: var(--panel);
+  color: var(--text); font-weight: 600; font-size: 17px; }
+.chapters a:hover { border-color: var(--accent); color: var(--accent); text-decoration: none; }
+.books { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(190px, 1fr)); gap: 8px; }
+.books a { display: block; padding: 10px 14px; border-radius: 8px; border: 1px solid var(--line); background: var(--panel); color: var(--text); }
+.books a:hover { border-color: var(--accent); text-decoration: none; }
+.books b { font-size: 17px; }
+.books small { display: block; color: var(--sub); font-size: 13px; }
+.tag { font-size: 11px; padding: 1px 6px; border-radius: 6px; background: #353535; color: var(--accent); margin-inline-start: 4px; vertical-align: 2px; }
+.foot { border-top: 1px solid var(--line); background: var(--head); color: var(--sub); text-align: center; padding: 18px 20px 26px; font-size: 14px; }
+.foot b { color: var(--text); }
+.foot p { margin: 4px 0; }
+.foot .small { font-size: 12px; }
+@media (max-width: 720px) {
+  .top { padding: 8px 12px; }
+  .brand b { font-size: 21px; }
+  .brand img { width: 34px; height: 34px; }
+  .crumbs { padding: 10px 16px 0; font-size: 13px; }
+  .page { padding: 6px 16px 30px; }
+  h1 { font-size: 27px; }
+  .text { font-size: 23px; text-align: right; }
+  .vn { font-size: 12px; }
+  .open { padding: 7px 12px; font-size: 13px; }
+}
+@media (max-width: 420px) { .brand small { display: none; } }
+@media print {
+  .top, .crumbs, .pager, .app-note { display: none; }
+  body, .foot { background: #fff; color: #000; }
+}
