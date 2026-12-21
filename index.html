@@ -1,0 +1,368 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>الكتاب المقدس مع الأسفار القانونية الثانية</title>
+<meta name="description" content="الكتاب المقدس مع الأسفار القانونية الثانية باللغة العربية، مشكولاً، مع البحث في النص كله.">
+<meta name="theme-color" content="#0C1426">
+<meta name="color-scheme" content="dark light">
+<link rel="icon" href="favicon.ico" sizes="any">
+<link rel="icon" href="img/icon-192.png" type="image/png">
+<link rel="apple-touch-icon" href="img/icon-180.png">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="preload" href="fonts/amiri-regular.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/app.css">
+</head>
+<body>
+
+<!-- Icons (drawn as lines, in the current text color) -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <symbol id="i-search" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 21 21"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></symbol>
+    <symbol id="i-gear" viewBox="0 0 24 24"><circle cx="12" cy="12" r="3.2"/><path d="M12 2.8v2.4M12 18.8v2.4M4.6 4.6l1.7 1.7M17.7 17.7l1.7 1.7M2.8 12h2.4M18.8 12h2.4M4.6 19.4l1.7-1.7M17.7 6.3l1.7-1.7"/><circle cx="12" cy="12" r="6.6"/></symbol>
+    <symbol id="i-font-up" viewBox="0 0 24 24"><path d="M3 19 9 5l6 14M5.2 14h7.6"/><path d="M17 8.5l2.5-3 2.5 3"/></symbol>
+    <symbol id="i-font-down" viewBox="0 0 24 24"><path d="M3 19 9 5l6 14M5.2 14h7.6"/><path d="M17 5.5l2.5 3 2.5-3"/></symbol>
+    <symbol id="i-prev" viewBox="0 0 24 24"><path d="M9 6l6 6-6 6"/></symbol>
+    <symbol id="i-next" viewBox="0 0 24 24"><path d="M15 6l-6 6 6 6"/></symbol>
+    <symbol id="i-down" viewBox="0 0 24 24"><path d="M6 9l6 6 6-6"/></symbol>
+    <symbol id="i-up" viewBox="0 0 24 24"><path d="M6 15l6-6 6 6"/></symbol>
+    <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2.5v2.5M12 19v2.5M4.6 4.6l1.8 1.8M17.6 17.6l1.8 1.8M2.5 12H5M19 12h2.5M4.6 19.4l1.8-1.8M17.6 6.4l1.8-1.8"/></symbol>
+    <symbol id="i-moon" viewBox="0 0 24 24"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5z"/></symbol>
+    <symbol id="i-system" viewBox="0 0 24 24"><rect x="3" y="4.5" width="18" height="12" rx="2"/><path d="M8.5 20h7M12 16.5V20"/></symbol>
+    <symbol id="i-palette" viewBox="0 0 24 24"><path d="M12 3a9 9 0 1 0 0 18c1.4 0 2-1 1.6-2.2-.5-1.3.2-2.8 1.9-2.8H18a3 3 0 0 0 3-3c0-5.5-4-10-9-10z"/><circle cx="7.5" cy="11" r="1.2"/><circle cx="10.5" cy="7" r="1.2"/><circle cx="15" cy="7.5" r="1.2"/></symbol>
+    <symbol id="i-info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 11v6M12 7.5v.5"/></symbol>
+    <symbol id="i-copy" viewBox="0 0 24 24"><rect x="8.5" y="8.5" width="11" height="11" rx="2"/><path d="M15.5 8.5V6a1.5 1.5 0 0 0-1.5-1.5H6A1.5 1.5 0 0 0 4.5 6v8A1.5 1.5 0 0 0 6 15.5h2.5"/></symbol>
+    <symbol id="i-plus" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></symbol>
+    <symbol id="i-book" viewBox="0 0 24 24"><path d="M12 6.5C10 5 7 4.5 3.5 5v13c3.5-.5 6.5 0 8.5 1.5 2-1.5 5-2 8.5-1.5V5C17 4.5 14 5 12 6.5zM12 6.5v13"/></symbol>
+    <symbol id="i-edit" viewBox="0 0 24 24"><path d="M4 20h4L19 9l-4-4L4 16v4zM13.5 6.5l4 4"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></symbol>
+    <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></symbol>
+    <symbol id="i-list" viewBox="0 0 24 24"><path d="M9 7h11M9 12h11M9 17h11"/><circle cx="5" cy="7" r=".8"/><circle cx="5" cy="12" r=".8"/><circle cx="5" cy="17" r=".8"/></symbol>
+  </defs>
+</svg>
+
+<!-- ================= Start-up screen ================= -->
+<div id="splash" class="splash" role="progressbar" aria-label="جارٍ التحميل" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0">
+  <div class="splash-card">
+    <img src="img/splash.jpg" alt="" class="splash-img">
+    <div class="splash-bottom">
+      <div class="splash-row">
+        <div>
+          <div class="splash-title">الكتاب المقدس مع الأسفار القانونية الثانية</div>
+          <div id="splashStatus" class="splash-status">جارٍ التحميل…</div>
+        </div>
+        <div id="splashVersion" class="splash-version"></div>
+      </div>
+      <div class="splash-track"><div id="splashBar" class="splash-bar"></div></div>
+    </div>
+  </div>
+  <noscript><p class="splash-noscript">يحتاج البرنامج إلى تفعيل JavaScript في المتصفح.</p></noscript>
+</div>
+
+<!-- ================= The program ================= -->
+<div id="app" class="app" hidden>
+  <header class="header">
+    <button id="menuButton" class="header-icon narrow-only" type="button" title="الأسفار والأصحاحات" aria-label="الأسفار والأصحاحات" aria-expanded="false">
+      <svg class="icon"><use href="#i-menu"/></svg>
+    </button>
+    <div class="brand">
+      <img src="img/logo.png" alt="" class="brand-logo">
+      <div class="brand-text">
+        <div class="brand-title">الكتاب المقدس</div>
+        <div class="brand-sub">مع الأسفار القانونية الثانية</div>
+      </div>
+    </div>
+
+    <div class="search">
+      <svg class="icon search-icon"><use href="#i-search"/></svg>
+      <input id="searchBox" type="search" autocomplete="off" spellcheck="false" enterkeyhint="search"
+             placeholder="ابحث في جميع نصوص الكتاب المقدس…" aria-label="البحث في نصوص الكتاب المقدس">
+      <button id="clearSearch" class="search-clear" type="button" title="مسح البحث" aria-label="مسح البحث" hidden>
+        <svg class="icon"><use href="#i-close"/></svg>
+      </button>
+    </div>
+
+    <div class="header-tools">
+      <div class="size-pill">
+        <button id="fontLarger" class="header-icon" type="button" title="تكبير الخط  (Ctrl و +)" aria-label="تكبير الخط">
+          <svg class="icon"><use href="#i-font-up"/></svg>
+        </button>
+        <span id="fontSizeLabel" class="size-label" title="حجم الخط"></span>
+        <button id="fontSmaller" class="header-icon" type="button" title="تصغير الخط  (Ctrl و -)" aria-label="تصغير الخط">
+          <svg class="icon"><use href="#i-font-down"/></svg>
+        </button>
+      </div>
+      <button id="settingsButton" class="header-toggle" type="button" title="إعدادات البرنامج" aria-label="إعدادات البرنامج"
+              aria-haspopup="dialog" aria-expanded="false">
+        <svg class="icon"><use href="#i-gear"/></svg>
+      </button>
+    </div>
+  </header>
+
+  <div class="body">
+    <!-- Navigation: testament, books, chapters -->
+    <aside id="sidebar" class="sidebar" aria-label="الأسفار والأصحاحات">
+      <div class="segment-track two">
+        <button id="oldTestament" class="segment" type="button" role="radio">العهد القديم</button>
+        <button id="newTestament" class="segment" type="button" role="radio">العهد الجديد</button>
+      </div>
+      <div class="side-head">
+        <span id="booksHeader" class="section-label">الأسفار</span>
+        <span id="booksCount" class="muted-small"></span>
+      </div>
+      <div class="book-filter">
+        <svg class="icon"><use href="#i-search"/></svg>
+        <input id="bookFilter" type="text" autocomplete="off" spellcheck="false" placeholder="ابحث عن سفر بالاسم…"
+               title="اكتب جزءاً من اسم السفر، مثل: تكوين، يوحنا، مكابيين" aria-label="ابحث عن سفر بالاسم">
+        <button id="clearBookFilter" class="tool-icon small" type="button" title="مسح" aria-label="مسح" hidden>
+          <svg class="icon"><use href="#i-close"/></svg>
+        </button>
+      </div>
+      <div id="noBookMatch" class="muted-small center" hidden>لا يوجد سفر بهذا الاسم</div>
+      <div id="bookList" class="book-list" role="listbox" aria-label="الأسفار"></div>
+      <div class="side-head chapters-head">
+        <span id="chaptersHeader" class="section-label">الأصحاحات</span>
+        <span id="chapterCount" class="muted-small"></span>
+      </div>
+      <div id="chapterList" class="chapter-list" role="listbox" aria-label="الأصحاحات"></div>
+    </aside>
+    <div id="sidebarScrim" class="scrim" hidden></div>
+
+    <!-- Reading area -->
+    <main class="reader-pane">
+      <div class="reader-head">
+        <button id="prevButton" class="nav-button" type="button" title="السابق  (Ctrl و →)">
+          <svg class="icon small"><use href="#i-prev"/></svg><span>السابق</span>
+        </button>
+        <div class="titles">
+          <div class="title-row">
+            <h1 id="bookTitle" class="book-title"></h1>
+            <span id="chapterTitle" class="chapter-pill"></span>
+          </div>
+          <div id="bookInfo" class="book-info"></div>
+        </div>
+        <button id="nextButton" class="nav-button" type="button" title="التالي  (Ctrl و ←)">
+          <span>التالي</span><svg class="icon small"><use href="#i-next"/></svg>
+        </button>
+      </div>
+      <button id="showResults" class="results-chip narrow-only" type="button" hidden>
+        <svg class="icon small"><use href="#i-list"/></svg><span id="showResultsText">نتائج البحث</span>
+      </button>
+      <div id="reader" class="reader" tabindex="0" aria-live="polite">
+        <article id="doc" class="doc"></article>
+      </div>
+    </main>
+
+    <!-- Search results -->
+    <aside id="resultsPanel" class="results" aria-label="نتائج البحث" hidden>
+      <div class="results-head">
+        <div>
+          <div class="results-title">نتائج البحث</div>
+          <div id="resultsSummary" class="results-summary"></div>
+        </div>
+        <button id="closeResults" class="tool-icon" type="button" title="إغلاق النتائج  (Esc)" aria-label="إغلاق النتائج">
+          <svg class="icon"><use href="#i-close"/></svg>
+        </button>
+      </div>
+      <div class="results-options">
+        <div class="segment-track four" role="radiogroup" aria-label="نطاق البحث">
+          <button class="segment" type="button" role="radio" data-scope="all">الكل</button>
+          <button class="segment" type="button" role="radio" data-scope="old">العهد القديم</button>
+          <button class="segment" type="button" role="radio" data-scope="new">العهد الجديد</button>
+          <button class="segment" type="button" role="radio" data-scope="book">هذا السفر</button>
+        </div>
+        <div class="options-row">
+          <button id="wholeWord" class="pill-toggle" type="button" aria-pressed="false" title="عند التفعيل لا تُحتسب الكلمة إذا كانت جزءاً من كلمة أطول">
+            <svg class="icon tiny check"><use href="#i-check"/></svg><span>مطابقة الكلمة كاملة</span>
+          </button>
+          <span class="spelling-hint" tabindex="0">
+            <svg class="icon tiny"><use href="#i-info"/></svg><span>لا يتأثر بطريقة كتابة الهمزة والياء</span>
+            <span class="hint-pop" role="tooltip">
+              يجد البحث الكلمة أيّاً كانت طريقة كتابتها:<br>
+              • أ إ آ = ا  (إبراهيم = ابراهيم)<br>
+              • ى = ي  (على = علي، فى = في)<br>
+              • ة = ه  (كلمة = كلمه)<br>
+              • ء ؤ ئ سواء  (مسئول = مسؤول، شئ = شيء)<br>
+              • خطيئة = خطية، مائة = مئة، قايلا = قائلا<br>
+              • التشكيل لا يؤثر، و«وقال» = «و قال»<br>
+              ضع العبارة بين علامتي تنصيص "..." للبحث عنها بترتيبها.
+            </span>
+          </span>
+        </div>
+      </div>
+      <div id="bookMatches" class="book-matches" hidden>
+        <div id="bookMatchesLabel" class="section-label">أسفار بهذا الاسم</div>
+        <div id="bookMatchesList" class="chips"></div>
+      </div>
+      <div class="results-body">
+        <div id="resultsList" class="results-list" role="listbox" aria-label="نتائج البحث"></div>
+        <div id="noResults" class="no-results" hidden>
+          <svg class="icon big"><use href="#i-search"/></svg>
+          <div id="noResultsText">لا توجد نتائج مطابقة</div>
+          <div id="suggestions" class="suggestions" hidden>
+            <div class="suggest-title">هل تقصد إحدى هذه الكلمات كما وردت في النص؟</div>
+            <div id="suggestionsList" class="chips center"></div>
+          </div>
+        </div>
+      </div>
+    </aside>
+  </div>
+</div>
+
+<!-- ================= Settings ================= -->
+<div id="settingsPanel" class="settings" role="dialog" aria-label="إعدادات البرنامج" hidden>
+  <div class="settings-title">إعدادات البرنامج</div>
+  <div id="settingsScroll" class="settings-scroll">
+
+    <div class="field-label first">حجم الخط</div>
+    <div class="slider-row">
+      <input id="fontSizeSlider" class="themed-slider" type="range" min="14" max="48" step="1" aria-label="حجم الخط">
+      <span id="fontSizeValue" class="slider-value"></span>
+    </div>
+
+    <div class="field-head">
+      <div><span class="section-label">نوع الخط</span> <span id="fontCount" class="muted-small"></span></div>
+      <button id="addFontButton" class="chip-button small" type="button"
+              title="أضف خطاً من ملف ‎.ttf‎ أو ‎.otf‎ أو ‎.woff2‎ — يُحفظ في المتصفح ولا يحتاج إلى تثبيته في الجهاز">
+        <svg class="icon tiny"><use href="#i-plus"/></svg><span>إضافة خط من ملف…</span>
+      </button>
+    </div>
+    <div class="font-box">
+      <div class="font-filter">
+        <svg class="icon tiny"><use href="#i-search"/></svg>
+        <input id="fontFilter" type="text" autocomplete="off" spellcheck="false" placeholder="ابحث باسم الخط…" aria-label="ابحث باسم الخط">
+      </div>
+      <div id="fontList" class="font-list" role="listbox" aria-label="نوع الخط"></div>
+    </div>
+    <div id="noFontMatch" class="muted-small note" hidden>لا يوجد خط بهذا الاسم.</div>
+    <button id="listDeviceFonts" class="link-button" type="button" hidden>عرض كل الخطوط العربية المثبّتة على الجهاز…</button>
+    <input id="fontFile" type="file" accept=".ttf,.otf,.ttc,.woff,.woff2" multiple hidden>
+
+    <div class="field-label">المظهر</div>
+    <div class="segment-track three" role="radiogroup" aria-label="المظهر">
+      <button class="segment" type="button" role="radio" data-mode="day" title="ألوان النهار دائماً"><svg class="icon tiny"><use href="#i-sun"/></svg><span>نهاري</span></button>
+      <button class="segment" type="button" role="radio" data-mode="night" title="ألوان الليل دائماً"><svg class="icon tiny"><use href="#i-moon"/></svg><span>ليلي</span></button>
+      <button class="segment" type="button" role="radio" data-mode="system" title="يتبع وضع الجهاز (فاتح أو داكن) ويتغيّر معه تلقائياً"><svg class="icon tiny"><use href="#i-system"/></svg><span>النظام</span></button>
+    </div>
+    <div id="modeHint" class="muted-small note"></div>
+
+    <div id="schemeLabel" class="field-label">ألوان القراءة</div>
+    <div id="schemeList" class="scheme-list" role="radiogroup" aria-label="ألوان القراءة"></div>
+
+    <button id="customizeToggle" class="expander" type="button" aria-expanded="false">
+      <svg class="icon tiny"><use href="#i-palette"/></svg><span class="expander-text">تخصيص الألوان</span>
+      <span id="customizeHint" class="muted-small"></span>
+      <svg class="icon tiny chevron"><use href="#i-down"/></svg>
+    </button>
+    <div id="customPanel" class="custom-panel" hidden>
+      <div id="customPreview" class="custom-preview">
+        <sup id="customPreviewNumber" class="vn">1</sup>&nbsp;<span id="customPreviewVerse"></span>
+      </div>
+      <div class="contrast-row">
+        <span id="contrastBadge" class="contrast-badge"
+              title="نسبة التباين بين لون النص ولون الخلفية (المعيار العالمي WCAG): 7:1 فأكثر ممتاز للقراءة الطويلة، و4.5:1 الحد الأدنى المقبول"></span>
+        <span id="contrastText" class="muted-small"></span>
+        <button id="fixContrast" class="chip-button small" type="button" title="يعدّل إضاءة لون النص حتى يصل التباين إلى 7:1 مع الحفاظ على درجة اللون">تحسين التباين</button>
+      </div>
+      <div class="segment-track three" role="radiogroup" aria-label="ما تريد تلوينه">
+        <button class="segment" type="button" role="radio" data-target="bg">لون الخلفية</button>
+        <button class="segment" type="button" role="radio" data-target="fg">لون النص</button>
+        <button class="segment" type="button" role="radio" data-target="accent" title="أرقام الآيات والعناصر المختارة وشريط العنوان">لون التمييز</button>
+      </div>
+      <div id="colorDots" class="color-dots"></div>
+      <div class="hex-row">
+        <span id="currentSwatch" class="swatch"></span>
+        <label for="hexBox" class="muted-small">رمز اللون</label>
+        <input id="hexBox" class="hex-box" type="text" maxlength="7" dir="ltr" spellcheck="false" autocomplete="off">
+      </div>
+      <div class="hsl-grid">
+        <label for="hueSlider" class="muted-small">درجة اللون</label><input id="hueSlider" class="color-slider" type="range" min="0" max="359" step="1">
+        <label for="satSlider" class="muted-small">التشبّع</label><input id="satSlider" class="color-slider" type="range" min="0" max="100" step="0.5">
+        <label for="lightSlider" class="muted-small">الإضاءة</label><input id="lightSlider" class="color-slider" type="range" min="0" max="100" step="0.5">
+      </div>
+      <div class="muted-small note">يبدأ التخصيص من الألوان المختارة، ويُحفظ في بطاقة «مخصص» لكل من النهار والليل على حدة. تُشتق ألوان بقية الواجهة من هذه الألوان تلقائياً.</div>
+    </div>
+
+    <div class="field-label">عرض الآيات</div>
+    <div class="segment-track two" role="radiogroup" aria-label="عرض الآيات">
+      <button class="segment" type="button" role="radio" data-layout="verses">كل آية في سطر</button>
+      <button class="segment" type="button" role="radio" data-layout="paragraph">نص متصل</button>
+    </div>
+
+    <div class="field-label">التشكيل</div>
+    <div class="segment-track two" role="radiogroup" aria-label="التشكيل">
+      <button class="segment" type="button" role="radio" data-tashkeel="on">مع التشكيل<span class="sample">كَلِمَة</span></button>
+      <button class="segment" type="button" role="radio" data-tashkeel="off">بدون تشكيل<span class="sample">كلمة</span></button>
+    </div>
+    <div class="muted-small note">كما في الكتاب المقدس المطبوع، دون تغيير أي كلمة من النص. البحث لا يتأثر بالتشكيل.</div>
+
+    <div class="field-label">الأرقام</div>
+    <div class="segment-track two" role="radiogroup" aria-label="الأرقام">
+      <button class="segment" type="button" role="radio" data-digits="arabic">عربية<span class="sample">١٢٣</span></button>
+      <button class="segment" type="button" role="radio" data-digits="latin">إنجليزية<span class="sample">123</span></button>
+    </div>
+    <div class="muted-small note">في أرقام الآيات والأصحاحات والقوائم ونتائج البحث وعنوان الصفحة، وفي النص المنسوخ.</div>
+
+    <button id="aboutButton" class="row-button" type="button">
+      <svg class="icon tiny"><use href="#i-info"/></svg><span>عن البرنامج</span>
+      <svg class="icon tiny chevron"><use href="#i-next"/></svg>
+    </button>
+  </div>
+</div>
+
+<!-- ================= About ================= -->
+<dialog id="aboutDialog" class="about" aria-labelledby="aboutTitle">
+  <div class="about-header">
+    <img src="img/logo.png" alt="" class="about-logo">
+    <div>
+      <div id="aboutTitle" class="about-title">الكتاب المقدس</div>
+      <div class="about-sub">مع الأسفار القانونية الثانية — باللغة العربية</div>
+    </div>
+  </div>
+  <div class="about-body">
+    <div class="about-text">
+      <p class="about-credit">قام بتطوير النسخة البرمجية للكتاب المقدس مع الأسفار القانونية الثانية - باللغة العربية.</p>
+      <div class="developer">
+        <div id="devArabic" class="dev-arabic"></div>
+        <div id="devEnglish" class="dev-english" dir="ltr"></div>
+        <div class="dev-line" dir="ltr"><span class="dev-key">E-mail: </span><a id="devEmail" title="مراسلة عبر البريد الإلكتروني"></a></div>
+        <div class="dev-line" dir="ltr"><span class="dev-key">Phone: </span><a id="devPhone"></a></div>
+      </div>
+      <div class="field-label">معلومات الإصدار</div>
+      <div id="aboutInfo" class="about-info"></div>
+      <p class="muted-small about-note">التشكيل: ترجمة فاندايك المشكولة من موقع eBible.org (ملكية عامة)، والأسفار القانونية الثانية من موقع الأنبا تكلاهيمانوت (St-Takla.org)</p>
+      <p class="muted-small about-note">الخطوط المدمجة في البرنامج (الأميري، وشهرزاد، ونوتو نسخ) مجانية، ونصوص تراخيصها:</p>
+      <p class="muted-small about-note" dir="ltr">Font licenses — SIL Open Font License 1.1:
+        <a href="fonts/licenses/Amiri-OFL.txt" target="_blank" rel="noopener">Amiri</a> ·
+        <a href="fonts/licenses/ScheherazadeNew-OFL.txt" target="_blank" rel="noopener">Scheherazade New</a> ·
+        <a href="fonts/licenses/NotoNaskhArabic-OFL.txt" target="_blank" rel="noopener">Noto Naskh Arabic</a></p>
+      <div class="about-buttons">
+        <button id="copyInfo" class="chip-button" type="button"><svg class="icon tiny"><use href="#i-copy"/></svg><span id="copyInfoText">نسخ المعلومات</span></button>
+        <button id="closeAbout" class="nav-button wide" type="button">إغلاق</button>
+      </div>
+    </div>
+    <div class="about-picture" role="img" aria-label="الكتاب المقدس بجوار الشمعة"></div>
+  </div>
+</dialog>
+
+<!-- ================= Reader menu (right click) ================= -->
+<div id="contextMenu" class="context-menu" role="menu" hidden>
+  <button type="button" role="menuitem" data-cmd="copy"><span>نسخ</span><kbd>Ctrl+C</kbd></button>
+  <button type="button" role="menuitem" data-cmd="selectAll"><span>تحديد الكل</span><kbd>Ctrl+A</kbd></button>
+  <hr>
+  <button type="button" role="menuitem" data-cmd="copyChapter"><span>نسخ الأصحاح كاملاً مع الشاهد</span></button>
+</div>
+
+<div id="toast" class="toast" role="status" hidden></div>
+
+<script src="data/buildinfo.js"></script>
+<script src="js/text.js"></script>
+<script src="js/bible.js"></script>
+<script src="js/search.js"></script>
+<script src="js/theme.js"></script>
+<script src="js/fonts.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
