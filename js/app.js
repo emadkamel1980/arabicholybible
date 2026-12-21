@@ -75,12 +75,17 @@ const Splash = {
   },
 };
 
-function loadScript(src) {
+/** Loads a data file; a dropped connection (common on phones) is tried again twice before giving up. */
+function loadScript(src, attempt = 1) {
   return new Promise((resolve, reject) => {
     const s = document.createElement("script");
-    s.src = src;
+    s.src = attempt === 1 ? src : src + "?retry=" + attempt;
     s.onload = resolve;
-    s.onerror = () => reject(new Error(src));
+    s.onerror = () => {
+      s.remove();
+      if (attempt >= 3) { reject(new Error(src)); return; }
+      setTimeout(() => loadScript(src, attempt + 1).then(resolve, reject), 800 * attempt);
+    };
     document.head.appendChild(s);
   });
 }
@@ -930,13 +935,13 @@ function showTestamentCounts() {
   $("bookInfo").textContent = info.join("  ·  ");
 }
 
-/** "الكتاب المقدس مع الأسفار القانونية الثانية - (العهد القديم - التكوين - الأصحاح ١)" */
+/** "الكتاب المقدس باللغة العربية مع الأسفار القانونية الثانية - (العهد القديم - التكوين - الأصحاح ١)": the site's name first. */
 function updateWindowTitle() {
   const cur = App.current;
   if (!cur) return;
   const b = cur.book;
   // The right-to-left marks keep the parts in order in the tab and the task bar.
-  document.title = "\u200F" + "الكتاب المقدس مع الأسفار القانونية الثانية - ("
+  document.title = "\u200F" + "الكتاب المقدس باللغة العربية مع الأسفار القانونية الثانية - ("
     + (b.isOld ? "العهد القديم" : "العهد الجديد") + " - " + b.shortName + " - " + chapterLabel(cur) + ")" + "\u200F";
 }
 
