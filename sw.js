@@ -6,7 +6,7 @@
  */
 "use strict";
 
-const CACHE = "bible-20-0573fa7fee";
+const CACHE = "bible-20-ea0cc36c58";
 const FILES = [
   "./",
   "css/app.css",
@@ -23,6 +23,7 @@ const FILES = [
   "img/about.jpg",
   "img/app-store-icon.webp",
   "img/app-store.svg",
+  "img/facebook.svg",
   "img/icon-180.png",
   "img/icon-192.png",
   "img/icon-32.png",

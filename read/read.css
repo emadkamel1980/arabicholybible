@@ -70,6 +70,7 @@ h1 .ch::before { content: "— "; color: var(--sub); }
 .foot b { color: var(--text); }
 .foot p { margin: 4px 0; }
 .foot .small { font-size: 12px; }
+.foot .fb { display: inline-flex; align-items: center; gap: 8px; min-height: 44px; padding: 0 10px; font-weight: 600; }
 @media (max-width: 720px) {
   .top { padding: 8px 12px; }
   .brand b { font-size: 21px; }

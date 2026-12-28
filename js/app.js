@@ -167,6 +167,7 @@ function openStartChapter() {
   const fromLink = chapterFromHash();
   if (fromLink) { showChapter(fromLink.chapter, fromLink.verse); return; }
   const start = BibleData.findChapter(App.settings.bookId, App.settings.chapter) || BibleData.allChapters[0];
+  App.homeChapter = start;
   showChapter(start, null);
 }
 
@@ -961,6 +962,9 @@ function showTestamentCounts() {
 function updateWindowTitle() {
   const cur = App.current;
   if (!cur) return;
+  // Opened from the site's own address: the page keeps the site's title (the one search engines show) until another chapter is opened.
+  if (App.homeChapter === cur) return;
+  App.homeChapter = null;
   const b = cur.book;
   // The right-to-left marks keep the parts in order in the tab and the task bar.
   document.title = "\u200F" + "الكتاب المقدس باللغة العربية مع الأسفار القانونية الثانية - ("
