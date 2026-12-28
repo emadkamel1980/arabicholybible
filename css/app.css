@@ -373,6 +373,30 @@ input[type="range"] { -webkit-appearance: none; appearance: none; background: tr
 a.row-button { color: inherit; text-decoration: none; box-sizing: border-box; }
 .row-button + .row-button { margin-top: 8px; }
 
+/* ================= App Store (the website only): the card with the text, and its row in the settings ================= */
+.get-app {
+  position: relative; display: flex; flex-wrap: wrap; align-items: center; gap: 16px 22px;
+  max-width: 940px; margin: 22px auto 0; padding: 20px 24px; border-radius: 22px;
+  border: 1.5px solid var(--AccentBr); background: var(--AccentSoftBr); color: var(--TextBr);
+}
+.doc + .get-app { margin: 0 auto 60px; }
+.get-app-icon { flex: none; width: 124px; height: 124px; border-radius: 22.4%; box-shadow: 0 0 0 1px rgba(246,217,139,.35), 0 8px 22px rgba(0,0,0,.35); }
+.get-app-text { flex: 999 1 190px; min-width: 0; padding-inline-end: 18px; }
+.get-app-name { font-size: 23px; font-weight: 700; line-height: 1.5; text-wrap: balance; }
+.get-app-note { margin-top: 4px; font-size: 15.5px; line-height: 1.7; color: var(--SubTextBr); }
+.get-app-button {
+  flex: 1 0 auto; display: flex; align-items: center; justify-content: center; gap: 12px; min-height: 64px; padding: 6px 24px;
+  border-radius: 16px; background: var(--AccentBr); color: var(--AccentFg); font-size: 20px; font-weight: 700; text-decoration: none;
+}
+.get-app-button:hover { filter: brightness(1.08); }
+.get-app-button img { flex: none; }
+.get-app-close { position: absolute; top: 8px; inset-inline-end: 8px; }
+.store-row { padding: 12px; gap: 14px; border-color: var(--AccentBr); background: var(--AccentSoftBr); }
+.store-row img { flex: none; width: 72px; height: 72px; border-radius: 22.4%; }
+.store-row-text { display: flex; flex-direction: column; gap: 3px; min-width: 0; }
+.store-row-text b { font-size: 16px; }
+.store-row-text span { font-size: 14px; font-weight: 400; color: var(--SubTextBr); }
+
 .custom-panel { margin-top: 12px; }
 .custom-preview { border-radius: 10px; padding: 10px 16px 12px; border: 1px solid var(--BorderBr); font-family: var(--reader-font); font-size: 22px; line-height: 36px; text-align: justify; }
 .custom-preview .vn { font-size: 12px; }
@@ -478,6 +502,12 @@ a.row-button { color: inherit; text-decoration: none; box-sizing: border-box; }
   .title-row { gap: 8px; }
   .doc { padding: 18px 12px 80px; }
   .doc p { padding: 2px 4px; }
+  .get-app { margin: 14px 12px 0; padding: 16px; gap: 14px 16px; border-radius: 20px; }
+  .doc + .get-app { margin: 0 12px 40px; }
+  .get-app-icon { width: 104px; height: 104px; }
+  .get-app-text { flex-basis: 150px; }
+  .get-app-name { font-size: 20px; }
+  .get-app-note { font-size: 14.5px; }
   .settings { inset: auto 8px 8px 8px !important; width: auto; max-height: 82vh; }
   .about-body { grid-template-columns: 1fr; }
   .about-picture { order: -1; width: 100%; height: auto; aspect-ratio: 1; max-width: 300px; justify-self: center; }
@@ -506,7 +536,7 @@ a.row-button { color: inherit; text-decoration: none; box-sizing: border-box; }
 }
 
 @media print {
-  .header, .sidebar, .results, .reader-head .nav-button, .results-chip { display: none !important; }
+  .header, .sidebar, .results, .reader-head .nav-button, .results-chip, .get-app { display: none !important; }
   body, .app, .body, .reader-pane, .reader { display: block; height: auto; overflow: visible; background: #fff; color: #000; }
   .doc { color: #000; max-width: none; padding: 0; }
 }

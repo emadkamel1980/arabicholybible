@@ -6,7 +6,7 @@
  */
 "use strict";
 
-const CACHE = "bible-20-5e74194991";
+const CACHE = "bible-20-e06ef5f78f";
 const FILES = [
   "./",
   "css/app.css",
@@ -21,6 +21,8 @@ const FILES = [
   "fonts/scheherazade-bold.woff2",
   "fonts/scheherazade-regular.woff2",
   "img/about.jpg",
+  "img/app-store-icon.webp",
+  "img/app-store.svg",
   "img/icon-180.png",
   "img/icon-192.png",
   "img/icon-32.png",

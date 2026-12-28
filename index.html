@@ -202,6 +202,19 @@
         <svg class="icon small"><use href="#i-list"/></svg><span id="showResultsText">نتائج البحث</span>
       </button>
       <div id="reader" class="reader" tabindex="0" aria-live="polite">
+        <!-- App Store: the website only (the phone apps are built without these parts) -->
+        <aside id="getApp" class="get-app" aria-label="البرنامج على App Store" aria-live="off">
+          <img class="get-app-icon" src="img/app-store-icon.webp" width="360" height="360" alt="">
+          <div class="get-app-text">
+            <div class="get-app-name">الكتاب المقدس مع الأسفار القانونية الثانية</div>
+            <div class="get-app-note">متاح الآن مجاناً لأجهزة iPhone وiPad، ويعمل دون إنترنت.</div>
+          </div>
+          <a class="get-app-button" href="https://apps.apple.com/app/id6850920197" target="_blank" rel="noopener"><img src="img/app-store.svg" width="36" height="36" alt=""><span>تحميل من App Store</span></a>
+          <button id="closeGetApp" class="tool-icon get-app-close" type="button" title="إخفاء" aria-label="إخفاء بطاقة App Store">
+            <svg class="icon"><use href="#i-close"/></svg>
+          </button>
+        </aside>
+        <!-- /App Store -->
         <article id="doc" class="doc"></article>
       </div>
     </main>
@@ -356,6 +369,13 @@
     </div>
     <div class="muted-small note">في أرقام الآيات والأصحاحات والقوائم ونتائج البحث وعنوان الصفحة، وفي النص المنسوخ.</div>
 
+    <!-- App Store: the website only (the phone apps are built without these parts) -->
+    <a id="appStoreLink" class="row-button store-row" href="https://apps.apple.com/app/id6850920197" target="_blank" rel="noopener">
+      <img src="img/app-store-icon.webp" width="360" height="360" alt="">
+      <span class="store-row-text"><b>نسخة iPhone وiPad</b><span>تحميل من App Store مجاناً</span></span>
+      <svg class="icon tiny chevron"><use href="#i-next"/></svg>
+    </a>
+    <!-- /App Store -->
     <button id="aboutButton" class="row-button" type="button">
       <svg class="icon tiny"><use href="#i-info"/></svg><span>عن البرنامج</span>
       <svg class="icon tiny chevron"><use href="#i-next"/></svg>
