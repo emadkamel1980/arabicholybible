@@ -6,7 +6,7 @@
  */
 "use strict";
 
-const CACHE = "bible-20-e06ef5f78f";
+const CACHE = "bible-20-0573fa7fee";
 const FILES = [
   "./",
   "css/app.css",

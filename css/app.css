@@ -376,10 +376,10 @@ a.row-button { color: inherit; text-decoration: none; box-sizing: border-box; }
 /* ================= App Store (the website only): the card with the text, and its row in the settings ================= */
 .get-app {
   position: relative; display: flex; flex-wrap: wrap; align-items: center; gap: 16px 22px;
-  max-width: 940px; margin: 22px auto 0; padding: 20px 24px; border-radius: 22px;
+  margin: 22px max(18px, calc((100% - 940px) / 2)) 0; padding: 20px 24px; border-radius: 22px;
   border: 1.5px solid var(--AccentBr); background: var(--AccentSoftBr); color: var(--TextBr);
 }
-.doc + .get-app { margin: 0 auto 60px; }
+.doc + .get-app { margin: 0 max(18px, calc((100% - 940px) / 2)) 60px; }
 .get-app-icon { flex: none; width: 124px; height: 124px; border-radius: 22.4%; box-shadow: 0 0 0 1px rgba(246,217,139,.35), 0 8px 22px rgba(0,0,0,.35); }
 .get-app-text { flex: 999 1 190px; min-width: 0; padding-inline-end: 18px; }
 .get-app-name { font-size: 23px; font-weight: 700; line-height: 1.5; text-wrap: balance; }
